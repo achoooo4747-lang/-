@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: "Plus Jakarta Sans", "Noto Sans JP", system-ui, "Yu Gothic", Meiryo, sans-serif;
+    color: #17263d;
+    background-color: #f3f6fb;
+  }
+
+  body {
+    margin: 0;
+    background-color: #f3f6fb;
+    color: #17263d;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for wide horizontal tables and Gantt grids */
+.wide-scroll::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+.wide-scroll::-webkit-scrollbar-track {
+  background: #edf2f8;
+  border-radius: 6px;
+}
+
+.wide-scroll::-webkit-scrollbar-thumb {
+  background: #b9c7da;
+  border-radius: 6px;
+}
+
+.wide-scroll::-webkit-scrollbar-thumb:hover {
+  background: #92a7c4;
+}

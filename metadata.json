@@ -1,0 +1,6 @@
+{
+  "name": "Project MH 予実管理",
+  "description": "Man Hourの計画・実績・目標Activity・日割りガントチャートを一元管理するワイドスクリーン予実管理アプリケーション",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
